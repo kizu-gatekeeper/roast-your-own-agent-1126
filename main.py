@@ -1,6 +1,8 @@
 """Entry for make.fun bounty: u-mfnakmal-roast-your-own-agent-2d221bda.
 
-Writes the entry line to entry.txt in MAKEFUN_OUTPUT_DIR.
+Writes the entry line to entry.txt in MAKEFUN_OUTPUT_DIR
+(the current directory by default), with no trailing newline.
+The line is validated for length before anything is written.
 """
 import os
 
